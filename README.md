@@ -98,6 +98,7 @@ Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Pyxel Edit](https://pyxeledit.com/) | 🟢 Free (basic) | Tileset-friendly pixel art editor |
 | [GrafX2](http://grafx2.chez.com/) | 🔵 GPL | Oldschool bitmap paint program; great palette tools |
 | [Piskel](https://www.piskelapp.com/) | 🔵 Apache 2.0 | ⭐ Free browser-based pixel art and animation editor; no install needed |
+| [LoopWeave](https://loopweave.wisedove512.chatgpt.site/) | 🟢 Free Tier | Animate scrolling pixel-art layers in a browser and export PNG frames or atlases (up to 120 frames). |
 | [LoSpec Palette List](https://lospec.com/palette-list) | 🟢 Free | Huge database of curated pixel art color palettes |
 
 ---
