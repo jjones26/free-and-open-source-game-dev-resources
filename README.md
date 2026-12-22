@@ -329,6 +329,7 @@ Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md).
 |------|---------|-------|
 | [Physics Editor (free tools)](https://www.codeandweb.com/physicseditor) | 🟢 Free Tier | Collision shape editor |
 | [TexturePacker (free)](https://www.codeandweb.com/texturepacker) | 🟢 Free Tier | Sprite sheet packer |
+| [Quarry](https://thestoryshack.com/writer/interactive-story-maker/) | 🟢 Free Tier | Playtest branching dialogue and alternate endings in a browser |
 | [ShoeBox](https://renderhjs.net/shoebox/) | 🟢 Free | Sprite sheet and bitmap font tools |
 | [Spine (trial)](https://esotericsoftware.com/) | 🟢 Free Trial | Industry-standard 2D skeletal animation; paid but trial is functional |
 | [DragonBones](https://dragonbones.github.io/) | 🔵 MIT | Free 2D skeletal animation tool |
